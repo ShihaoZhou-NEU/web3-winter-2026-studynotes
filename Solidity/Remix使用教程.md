@@ -7,3 +7,18 @@
 > 给小白的记忆口诀：
 >
 > 蓝色随便点，橙色要花钱，红色是打钱。
+
+[[GitHub repository]](https://github.com/ShihaoZhou-NEU/Solidity_Learning)
+
+从最小到最大排列：
+
+| 单位                    | Wei 值   | 换算关系                              | 用途场景     |
+| :---------------------- | :------- | :------------------------------------ | :----------- |
+| **Wei**                 | 1 Wei    | 最小单位                              | 底层计算     |
+| **Kwei (Babbage)**      | 10³ Wei  | 1 Kwei = 1,000 Wei                    | -            |
+| **Mwei (Lovelace)**     | 10⁶ Wei  | 1 Mwei = 1,000,000 Wei                | -            |
+| **Gwei (Shannon)**      | 10⁹ Wei  | 1 Gwei = 1,000,000,000 Wei            | **Gas 费用** |
+| **Microether (Szabo)**  | 10¹² Wei | 1 Szabo = 1,000,000,000,000 Wei       | -            |
+| **Milliether (Finney)** | 10¹⁵ Wei | 1 Finney = 0.001 ETH                  | -            |
+| **Ether (ETH)**         | 10¹⁸ Wei | 1 ETH = 1,000,000,000,000,000,000 Wei | **交易计价** |
+| **Kether**              | 10²¹ Wei | 1,000 ETH                             | -            |
